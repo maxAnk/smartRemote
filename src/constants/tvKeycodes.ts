@@ -1,0 +1,27 @@
+export const TV_KEYCODES = {
+  POWER: 26,
+  VOLUME_UP: 24,
+  VOLUME_DOWN: 25,
+  MUTE: 164,
+  DPAD_UP: 19,
+  DPAD_DOWN: 20,
+  DPAD_LEFT: 21,
+  DPAD_RIGHT: 22,
+  DPAD_CENTER: 23,
+  BACK: 4,
+  HOME: 3,
+  CHANNEL_UP: 166,
+  CHANNEL_DOWN: 167,
+  PLAY_PAUSE: 85,
+  MENU: 82,
+  SETTINGS: 176,
+  ENTER: 66,
+  APP_SWITCH: 187,
+  SEARCH: 84,
+  MEDIA_REWIND: 89,
+  MEDIA_FAST_FORWARD: 90,
+  MEDIA_NEXT: 87,
+  MEDIA_PREVIOUS: 88,
+} as const;
+
+export type TVKeycode = (typeof TV_KEYCODES)[keyof typeof TV_KEYCODES];
